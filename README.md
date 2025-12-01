@@ -37,7 +37,7 @@ Contains the raw dataset used by the ETL pipeline.
 
 The dataset used in this project is the **Online Retail** dataset from Kaggle:
 
-- Source: ```https://www.kaggle.com/code/hellbuoy/online-retail-k-means-hierarchical-clustering/input```
+- Source: https://www.kaggle.com/code/hellbuoy/online-retail-k-means-hierarchical-clustering/input
 - License: Please review the dataset license and terms of use on Kaggle before using it.
 
 ### 🔹 `/jupyter/Dockerfile`
