@@ -23,6 +23,7 @@ docker_data_pipeline/
 ├── notebooks/
 │   ├── etl_pipeline.ipynb
 │   └── .ipynb_checkpoints/
+│         └── etl_pipeline-checkpoint.ipynb
 │
 ├── postgres/
 │   └── Dockerfile
